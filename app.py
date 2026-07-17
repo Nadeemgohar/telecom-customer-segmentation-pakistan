@@ -137,7 +137,7 @@ with st.sidebar:
 **Created by:** Nadeem Gohar
 
 Segments **Pakistani telecom subscribers** (Jazz, Zong, Telenor, Ufone)
-into behavioral groups using **K-Means Clustering** — based on recharge
+into behavioral groups using **K-Means Clustering**  based on recharge
 amount, call/SMS/data usage, tenure, and complaint history.
 """)
     st.markdown("---")
@@ -164,7 +164,7 @@ amount, call/SMS/data usage, tenure, and complaint history.
 st.markdown('<div class="hero-title">Telecom Subscriber Segmentation</div>', unsafe_allow_html=True)
 st.markdown(
     '<div class="hero-subtitle">Segment Pakistani telecom subscribers (Jazz, Zong, Telenor, Ufone) into '
-    'behavioral groups using K-Means clustering — spot high-value customers, churn risks, and growth opportunities.</div>',
+    'behavioral groups using K-Means clustering  spot high-value customers, churn risks, and growth opportunities.</div>',
     unsafe_allow_html=True
 )
 
@@ -181,10 +181,10 @@ with tab1:
         st.markdown("#### 📝 Subscriber Details")
 
         provider = st.selectbox("Network Provider", ["Jazz", "Zong", "Telenor", "Ufone"])
-        recharge = st.slider("Monthly Recharge (PKR)", 50, 5000, 1000, step=50)
+        recharge = st.slider("Monthly Recharge (PKR)", 50, 20000, 1000, step=50)
         minutes = st.slider("Call Minutes / month", 0, 1500, 300)
-        sms = st.slider("SMS Count / month", 0, 150, 30)
-        data_gb = st.slider("Data Usage (GB/month)", 0.0, 60.0, 10.0, step=0.5)
+        sms = st.slider("SMS Count / month", 0, 50000, 30)
+        data_gb = st.slider("Data Usage (GB/month)", 0.0, 300.0, 10.0, step=0.5)
         tenure = st.slider("Tenure (months)", 0, 100, 12)
         complaints = st.slider("Complaints (last 6 months)", 0, 12, 1)
 

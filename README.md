@@ -8,7 +8,7 @@ A **Machine Learning** project built with **Scikit-learn** that groups telecom s
 
 ## 🚀 Live Demo
 
-🔗 **App:** [applink](https://telecom-customer-segmentation-pakistan-6bscw3rlltguefkxtsvjgw.streamlit.app/)
+🔗 **App:** [live demo link is here for of the model](https://telecom-customer-segmentation-pakistan-6bscw3rlltguefkxtsvjgw.streamlit.app/)
 
 🎥 **Video Demo:** 
 

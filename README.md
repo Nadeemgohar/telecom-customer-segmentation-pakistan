@@ -4,8 +4,6 @@ A **Machine Learning** project built with **Scikit-learn** that groups telecom s
 
 **Athor:** Nadeem Gohar
 
----
-
 ## 🚀 Live Demo
 
 🔗 **App:** [live demo link is here for of the model](https://telecom-customer-segmentation-pakistan-6bscw3rlltguefkxtsvjgw.streamlit.app/)
